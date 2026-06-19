@@ -1,3 +1,15 @@
+> # ⚠️ DEPRECATED — archived, read-only
+>
+> **Springfield Max v7.0** is deprecated and has been **superseded by Springfield v11.0**,
+> maintained in the private repo **`hiapplyco/simpsons`** (internal — access required).
+>
+> v11.0 is a strict superset: the full **28-character** cast (all built and callable),
+> an **API-grounded character schema** (thesimpsonsapi.com), an **adversarial Impeccable
+> design gate** (Llewellyn), an **observability gate** (Hibbert), and a modernized headless
+> runner. This repository is no longer maintained.
+
+---
+
 # Springfield Max v7.0
 
 Simpsons-themed autonomous workflow orchestrator for Claude Code. 17 specialized character agents with up to 50 iterations each.
